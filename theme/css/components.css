@@ -1,0 +1,484 @@
+/* Grade: four bars of rising height, filled up to the grade, then its name. Color and count
+   both carry the grade, so it reads without color too. */
+.c-grade {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  --c-grade: var(--c-fell);
+  --c-level: 1;
+  color: var(--c-grade);
+}
+
+.c-grade--moderate { --c-grade: var(--c-tarn); --c-level: 2; }
+.c-grade--hard { --c-grade: var(--c-bracken); --c-level: 3; }
+.c-grade--scramble { --c-grade: var(--c-ink); --c-level: 4; }
+
+.c-grade__bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 14px;
+  padding-bottom: 2px;
+}
+
+.c-grade__bars i {
+  width: 4px;
+  background: var(--c-rule);
+}
+
+.c-grade__bars i:nth-child(1) { height: 5px; }
+.c-grade__bars i:nth-child(2) { height: 8px; }
+.c-grade__bars i:nth-child(3) { height: 11px; }
+.c-grade__bars i:nth-child(4) { height: 14px; }
+
+.c-grade__bars i:nth-child(1),
+.c-grade--moderate .c-grade__bars i:nth-child(-n + 2),
+.c-grade--hard .c-grade__bars i:nth-child(-n + 3),
+.c-grade--scramble .c-grade__bars i {
+  background: var(--c-grade);
+}
+
+/* Status: a shape as well as a color. Clear a disc, take care a triangle, closed a square. */
+.c-status {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.c-status::before {
+  content: "";
+  flex: none;
+  margin-right: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c-fell);
+}
+
+.c-status--caution { color: var(--c-bracken); }
+.c-status--caution::before {
+  border-radius: 0;
+  background: var(--c-bracken);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  height: 11px;
+  width: 12px;
+}
+
+.c-status--closed { color: var(--c-ink); }
+.c-status--closed::before {
+  border-radius: 0;
+  background: var(--c-ink);
+}
+
+.c-status__issue {
+  font-weight: 400;
+  white-space: pre;
+}
+
+/* Forms */
+.c-search,
+.c-quick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px 16px;
+}
+
+.c-search {
+  margin: 28px 0 8px;
+  padding: 20px;
+  background: var(--c-lichen);
+}
+
+.c-field {
+  display: grid;
+  gap: 5px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.c-field--wide {
+  flex: 1 1 240px;
+}
+
+.c-field input,
+.c-field select {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--c-ink);
+  border-radius: 2px;
+  background: #fff;
+  color: var(--c-ink);
+  font: 400 1rem/1.3 var(--wp--preset--font-family--fira-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.c-field input:focus-visible,
+.c-field select:focus-visible,
+.c-button:focus-visible {
+  outline: 3px solid var(--c-tarn);
+  outline-offset: 2px;
+}
+
+.c-button {
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--c-ink);
+  color: var(--c-paper);
+  font: 600 1rem/1 var(--wp--preset--font-family--fira-sans);
+  cursor: pointer;
+}
+
+.c-button:hover {
+  background: var(--c-fell);
+}
+
+.c-count {
+  margin: 20px 0 4px;
+}
+
+.c-empty {
+  color: var(--c-scree);
+}
+
+.c-pages {
+  display: flex;
+  gap: 6px;
+  margin-top: 24px;
+}
+
+.c-pages a,
+.c-pages span {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  border: 1px solid var(--c-ink);
+  color: var(--c-ink);
+  text-decoration: none;
+}
+
+.c-pages span {
+  background: var(--c-ink);
+  color: var(--c-paper);
+}
+
+/* Condition board: a dated list, like notes pinned in date order. */
+.c-board {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-report {
+  padding: 14px 0 14px 16px;
+  border-bottom: 1px solid var(--c-rule);
+  border-left: 3px solid var(--c-fell);
+}
+
+.c-report--caution { border-left-color: var(--c-bracken); }
+.c-report--closed { border-left-color: var(--c-ink); }
+
+.c-report > * {
+  margin: 0;
+}
+
+.c-report__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: baseline;
+  color: var(--c-scree);
+  font-size: 0.8125rem;
+}
+
+.c-report__meta time {
+  font-weight: 600;
+  color: var(--c-ink);
+}
+
+.c-report__trail {
+  margin: 4px 0 2px;
+  font-size: 1.0625rem;
+}
+
+.c-report__trail a {
+  color: var(--c-ink);
+  text-decoration-color: var(--c-rule);
+  text-underline-offset: 3px;
+}
+
+.c-report__note,
+.c-report__diversion {
+  max-width: 60ch;
+  font-family: var(--c-serif);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.c-report__diversion {
+  margin-top: 6px;
+}
+
+.c-report__warden {
+  margin-top: 6px;
+  color: var(--c-scree);
+  font-size: 0.8125rem;
+}
+
+.c-report__warden::before {
+  content: "Walked by ";
+}
+
+.c-more {
+  margin: 14px 0 0;
+  font-weight: 600;
+}
+
+/* Home: the first band is a map sheet, its grid squares behind the title. */
+.c-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  max-width: var(--c-width);
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 80px) var(--c-gutter) clamp(36px, 5vw, 64px);
+  background: var(--c-grid);
+  background-position: var(--c-gutter) 0;
+}
+
+.c-sheet__intro h1 {
+  max-width: 15ch;
+  margin: 0 0 20px;
+}
+
+.c-sheet__intro .c-lead {
+  margin-bottom: 28px;
+  padding: 2px 0;
+  background: var(--c-paper);
+  box-shadow: 0 0 0 10px var(--c-paper);
+}
+
+.c-quick {
+  padding: 16px;
+  border: 2px solid var(--c-ink);
+  background: var(--c-paper);
+}
+
+.c-sheet__board {
+  align-self: start;
+  padding: 20px 22px 18px;
+  background: var(--c-paper);
+  border-top: 6px solid var(--c-ink);
+  box-shadow: 0 0 0 1px var(--c-rule);
+}
+
+.c-board-title {
+  margin: 0 0 6px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.c-register {
+  margin-top: clamp(24px, 4vw, 48px);
+}
+
+.c-register__head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 32px;
+  align-items: baseline;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--c-ink);
+}
+
+.c-register__head h2 {
+  margin: 0;
+}
+
+.c-register__head p {
+  margin: 0;
+  color: var(--c-scree);
+}
+
+.c-legend {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+  margin: 10px 0 0;
+  font-size: 0.875rem;
+}
+
+.c-legend div {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.c-legend dt,
+.c-legend dd {
+  margin: 0;
+}
+
+.c-legend dd {
+  color: var(--c-scree);
+}
+
+.c-valley {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.28fr) 1fr;
+  gap: 8px 40px;
+  padding: 28px 0 8px;
+  border-bottom: 1px solid var(--c-ink);
+}
+
+.c-valley__head h3 {
+  margin: 10px 0 6px;
+}
+
+.c-valley__head p {
+  margin: 0;
+  color: var(--c-scree);
+  font-family: var(--c-serif);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.c-plate {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: end;
+  gap: 24px 40px;
+  margin-top: clamp(48px, 7vw, 96px);
+}
+
+.c-plate__photo {
+  aspect-ratio: 16 / 9;
+}
+
+.c-plate figcaption {
+  max-width: 34ch;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--c-ink);
+  font-family: var(--c-serif);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.c-grades {
+  margin-top: clamp(48px, 7vw, 88px);
+}
+
+.c-grades h2 {
+  margin: 0 0 18px;
+}
+
+.c-grades__list {
+  display: grid;
+  margin: 0;
+  border-top: 2px solid var(--c-ink);
+}
+
+.c-grades__list div {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 4px 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.c-grades__list dt,
+.c-grades__list dd {
+  margin: 0;
+}
+
+.c-grades__list dd {
+  max-width: 62ch;
+  font-family: var(--c-serif);
+}
+
+.c-grades__note {
+  max-width: 62ch;
+  margin: 16px 0 0;
+  color: var(--c-scree);
+}
+
+/* Conditions page */
+.c-conditions {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 40px clamp(32px, 5vw, 72px);
+  margin-top: 16px;
+}
+
+.c-aside-note {
+  align-self: start;
+  margin-top: 14px;
+  padding: 20px 22px;
+  background: var(--c-lichen);
+  font-family: var(--c-serif);
+  line-height: 1.5;
+}
+
+.c-aside-note h2 {
+  margin: 0 0 8px;
+  font-size: var(--wp--preset--font-size--large);
+}
+
+.c-results {
+  margin-top: 8px;
+}
+
+.c-results > .c-table--fells {
+  margin-top: 24px;
+}
+
+@media (max-width: 960px) {
+  .c-sheet,
+  .c-conditions,
+  .c-plate {
+    grid-template-columns: 1fr;
+  }
+
+  .c-valley {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .c-register__head {
+    grid-template-columns: 1fr;
+  }
+
+  .c-grades__list div {
+    grid-template-columns: 1fr;
+  }
+
+  .c-quick .c-button,
+  .c-search .c-button {
+    width: 100%;
+  }
+
+  .c-quick .c-field:not(.c-field--wide),
+  .c-search .c-field:not(.c-field--wide) {
+    flex: 1 1 120px;
+  }
+
+  .c-field select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "key": "group_fell_facts",
+  "title": "Fell",
+  "fields": [
+    {
+      "key": "field_fell_height",
+      "label": "Height",
+      "name": "height_m",
+      "type": "number",
+      "required": 1,
+      "append": "m",
+      "min": 0,
+      "wrapper": {
+        "width": "33"
+      },
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_fell_grid_ref",
+      "label": "OS grid reference",
+      "name": "grid_ref",
+      "type": "text",
+      "required": 1,
+      "wrapper": {
+        "width": "33"
+      },
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_fell_area",
+      "label": "Area",
+      "name": "area",
+      "type": "select",
+      "required": 1,
+      "wrapper": {
+        "width": "34"
+      },
+      "return_format": "label",
+      "choices": {
+        "eastern": "Eastern Fells",
+        "far-eastern": "Far Eastern Fells",
+        "central": "Central Fells",
+        "southern": "Southern Fells",
+        "northern": "Northern Fells",
+        "north-western": "North Western Fells",
+        "western": "Western Fells"
+      },
+      "allow_in_bindings": false
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "fell"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "acf_after_title",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "show_in_rest": 1
+}

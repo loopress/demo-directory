@@ -1,0 +1,13 @@
+{
+  "object_type": ["trail"],
+  "labels": {
+    "name": "Features",
+    "singular_name": "Feature",
+    "all_items": "All features",
+    "add_new_item": "Add new feature"
+  },
+  "hierarchical": false,
+  "show_in_rest": true,
+  "show_admin_column": true,
+  "rewrite": { "slug": "feature" }
+}

@@ -1,0 +1,1159 @@
+{
+  "valleys": [
+    {
+      "slug": "keswick",
+      "name": "Keswick and Derwentwater",
+      "description": "Catbells, Skiddaw and Blencathra, all within a bus ride of Keswick."
+    },
+    {
+      "slug": "ullswater",
+      "name": "Ullswater",
+      "description": "Helvellyn's eastern edges and the woods and falls along the lake."
+    },
+    {
+      "slug": "wasdale",
+      "name": "Wasdale",
+      "description": "England's deepest lake and highest mountain, at the end of a long single-track road."
+    },
+    {
+      "slug": "coniston",
+      "name": "Coniston",
+      "description": "Old copper mines under the Old Man, and the gentlest tarn walk in the register."
+    },
+    {
+      "slug": "grasmere",
+      "name": "Grasmere and Rydal",
+      "description": "Wordsworth's lakes, the Coffin Route and the Fairfield Horseshoe."
+    },
+    {
+      "slug": "langdale",
+      "name": "Langdale",
+      "description": "The Pikes, Stickle Tarn and the river down to Skelwith Force."
+    }
+  ],
+  "difficulty": [
+    {
+      "slug": "easy",
+      "name": "Easy",
+      "description": "Good paths and little climbing. Fine in trainers from May to September."
+    },
+    {
+      "slug": "moderate",
+      "name": "Moderate",
+      "description": "A real climb on clear paths. Boots, a map, a warm layer and water."
+    },
+    {
+      "slug": "hard",
+      "name": "Hard",
+      "description": "A long day on steep, rough ground. You need to navigate in cloud."
+    },
+    {
+      "slug": "scramble",
+      "name": "Scramble",
+      "description": "Hands on rock with a drop below. Not in wind, rain or snow unless you have done it before."
+    }
+  ],
+  "features": [
+    {
+      "slug": "tarn",
+      "name": "Tarn"
+    },
+    {
+      "slug": "waterfall",
+      "name": "Waterfall"
+    },
+    {
+      "slug": "ridge",
+      "name": "Ridge"
+    },
+    {
+      "slug": "lakeshore",
+      "name": "Lakeshore"
+    },
+    {
+      "slug": "woodland",
+      "name": "Woodland"
+    },
+    {
+      "slug": "bus-back",
+      "name": "Back by bus or boat"
+    }
+  ],
+  "fells": [
+    {
+      "slug": "catbells",
+      "title": "Catbells",
+      "height_m": 451,
+      "grid_ref": "NY 244 198",
+      "area": "north-western",
+      "valley": "keswick"
+    },
+    {
+      "slug": "skiddaw",
+      "title": "Skiddaw",
+      "height_m": 931,
+      "grid_ref": "NY 260 290",
+      "area": "northern",
+      "valley": "keswick"
+    },
+    {
+      "slug": "skiddaw-little-man",
+      "title": "Skiddaw Little Man",
+      "height_m": 865,
+      "grid_ref": "NY 266 278",
+      "area": "northern",
+      "valley": "keswick"
+    },
+    {
+      "slug": "blencathra",
+      "title": "Blencathra",
+      "height_m": 868,
+      "grid_ref": "NY 323 277",
+      "area": "northern",
+      "valley": "keswick"
+    },
+    {
+      "slug": "helvellyn",
+      "title": "Helvellyn",
+      "height_m": 950,
+      "grid_ref": "NY 342 151",
+      "area": "eastern",
+      "valley": "ullswater"
+    },
+    {
+      "slug": "catstye-cam",
+      "title": "Catstye Cam",
+      "height_m": 890,
+      "grid_ref": "NY 348 158",
+      "area": "eastern",
+      "valley": "ullswater"
+    },
+    {
+      "slug": "gowbarrow-fell",
+      "title": "Gowbarrow Fell",
+      "height_m": 481,
+      "grid_ref": "NY 407 218",
+      "area": "eastern",
+      "valley": "ullswater"
+    },
+    {
+      "slug": "scafell-pike",
+      "title": "Scafell Pike",
+      "height_m": 978,
+      "grid_ref": "NY 215 072",
+      "area": "southern",
+      "valley": "wasdale"
+    },
+    {
+      "slug": "coniston-old-man",
+      "title": "Coniston Old Man",
+      "height_m": 803,
+      "grid_ref": "SD 272 978",
+      "area": "southern",
+      "valley": "coniston"
+    },
+    {
+      "slug": "loughrigg-fell",
+      "title": "Loughrigg Fell",
+      "height_m": 335,
+      "grid_ref": "NY 347 051",
+      "area": "central",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "nab-scar",
+      "title": "Nab Scar",
+      "height_m": 450,
+      "grid_ref": "NY 355 072",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "heron-pike",
+      "title": "Heron Pike",
+      "height_m": 612,
+      "grid_ref": "NY 356 083",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "great-rigg",
+      "title": "Great Rigg",
+      "height_m": 766,
+      "grid_ref": "NY 356 104",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "fairfield",
+      "title": "Fairfield",
+      "height_m": 873,
+      "grid_ref": "NY 359 118",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "hart-crag",
+      "title": "Hart Crag",
+      "height_m": 822,
+      "grid_ref": "NY 368 112",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "dove-crag",
+      "title": "Dove Crag",
+      "height_m": 792,
+      "grid_ref": "NY 374 104",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "high-pike",
+      "title": "High Pike",
+      "height_m": 656,
+      "grid_ref": "NY 374 088",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "low-pike",
+      "title": "Low Pike",
+      "height_m": 508,
+      "grid_ref": "NY 373 078",
+      "area": "eastern",
+      "valley": "grasmere"
+    },
+    {
+      "slug": "pavey-ark",
+      "title": "Pavey Ark",
+      "height_m": 700,
+      "grid_ref": "NY 284 079",
+      "area": "central",
+      "valley": "langdale"
+    },
+    {
+      "slug": "harrison-stickle",
+      "title": "Harrison Stickle",
+      "height_m": 736,
+      "grid_ref": "NY 282 074",
+      "area": "central",
+      "valley": "langdale"
+    }
+  ],
+  "trails": [
+    {
+      "slug": "catbells-from-hawes-end",
+      "title": "Catbells from Hawes End",
+      "valley": "keswick",
+      "difficulty": "moderate",
+      "distance_km": 5.6,
+      "ascent_m": 410,
+      "time_min_h": 2.5,
+      "time_max_h": 3.5,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "ridge",
+        "lakeshore",
+        "woodland",
+        "bus-back"
+      ],
+      "fells": [
+        "catbells"
+      ],
+      "start": {
+        "place": "Hawes End jetty",
+        "grid_ref": "NY 251 213",
+        "postcode": "CA12 5UE",
+        "parking": true,
+        "parking_note": "Roadside spaces at Gutherscale, about 30, full by 9am on summer weekends.",
+        "bus": "Keswick Launch to Hawes End, every 30 minutes from April to November."
+      },
+      "stages": [
+        {
+          "name": "Hawes End to Skelgill Bank",
+          "distance_km": 1.2,
+          "note": "The rocky nose: one short step where you use your hands."
+        },
+        {
+          "name": "Skelgill Bank to the summit",
+          "distance_km": 1.0,
+          "note": "Two more rock steps, polished smooth by boots."
+        },
+        {
+          "name": "Summit to Hause Gate",
+          "distance_km": 0.8,
+          "note": "Grassy col. Turn left, down towards the lake."
+        },
+        {
+          "name": "Hause Gate to Manesty",
+          "distance_km": 1.0,
+          "note": "Steep, loose in places, through bracken."
+        },
+        {
+          "name": "Manesty to Hawes End",
+          "distance_km": 1.6,
+          "note": "Lakeshore path through oak woods and shingle bays."
+        }
+      ],
+      "excerpt": "The fell most people climb first: a short rocky nose, a ridge with Derwentwater below, and the lakeshore path back to the launch.",
+      "content": "<p>Catbells is small, but it behaves like a mountain. The ridge is narrow enough to feel the drop on both sides, and the two rock steps below the summit stop more people than the climb itself. Take them slowly, hands on the rock, and keep to the polished line.</p><p>From the summit, Hause Gate is the obvious grassy col to the south. Going down to Manesty is steeper than it looks from above: the old path has been repaired with stone steps, use them rather than the scree beside. The lakeshore path back to Hawes End is flat and sheltered, the right place to finish on a windy day.</p><p>If you come by launch, check the last boat back: in winter it leaves Hawes End at a quarter past four.</p>",
+      "image": "content/images/catbells.jpg",
+      "alt": "Looking north along the Catbells ridge to Derwentwater, Keswick and Skiddaw",
+      "winter_note": null
+    },
+    {
+      "slug": "skiddaw-from-latrigg",
+      "title": "Skiddaw from Latrigg car park",
+      "valley": "keswick",
+      "difficulty": "moderate",
+      "distance_km": 9.5,
+      "ascent_m": 650,
+      "time_min_h": 4,
+      "time_max_h": 5,
+      "route_type": "out-and-back",
+      "return_by": null,
+      "features": [],
+      "fells": [
+        "skiddaw-little-man",
+        "skiddaw"
+      ],
+      "start": {
+        "place": "Gale Road car park, above Keswick",
+        "grid_ref": "NY 281 253",
+        "postcode": "",
+        "parking": true,
+        "parking_note": "Free, about 50 spaces at the end of a narrow lane. Arrive before 9.",
+        "bus": ""
+      },
+      "stages": [
+        {
+          "name": "Car park to the Hawell memorial",
+          "distance_km": 0.8,
+          "note": "Steep zigzags from the first step."
+        },
+        {
+          "name": "Hawell memorial to the Little Man col",
+          "distance_km": 2.2,
+          "note": "A long pull on a wide stony path."
+        },
+        {
+          "name": "Detour over Skiddaw Little Man",
+          "distance_km": 0.6,
+          "note": "Worth it: the best view south over Derwentwater."
+        },
+        {
+          "name": "Col to Skiddaw summit",
+          "distance_km": 1.2,
+          "note": "Slate scree, a trig point and a stone wind shelter."
+        },
+        {
+          "name": "Back the same way",
+          "distance_km": 4.7,
+          "note": "Easy to rush. Knees, not lungs, set the pace."
+        }
+      ],
+      "excerpt": "England's sixth highest fell by its easiest way: a steady climb on a clear path, starting half way up already.",
+      "content": "<p>The Gale Road start gives you 300 metres of height for free, which is why this is the way most people climb Skiddaw. The path is wide and impossible to lose in summer, and dull enough on the way up that the view from the Little Man col comes as a surprise.</p><p>The summit ridge is a different place: open to the west, stony and often in cloud when Keswick is in sunshine. The wind shelters along it are there for a reason.</p>",
+      "image": "content/images/catbells.jpg",
+      "alt": "Skiddaw, the long fell on the skyline, from the Catbells ridge above Derwentwater",
+      "winter_note": "The summit ridge is exposed to the west. In snow the cairns are hard to follow and the wind chill is severe."
+    },
+    {
+      "slug": "blencathra-by-sharp-edge",
+      "title": "Blencathra by Sharp Edge",
+      "valley": "keswick",
+      "difficulty": "scramble",
+      "distance_km": 9.0,
+      "ascent_m": 760,
+      "time_min_h": 4.5,
+      "time_max_h": 6,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "tarn",
+        "ridge",
+        "bus-back"
+      ],
+      "fells": [
+        "blencathra"
+      ],
+      "start": {
+        "place": "White Horse Inn, Scales",
+        "grid_ref": "NY 340 268",
+        "postcode": "",
+        "parking": true,
+        "parking_note": "Small lay-by by the inn, 15 cars. Do not use the pub car park.",
+        "bus": "X5 Penrith to Keswick, Scales stop."
+      },
+      "stages": [
+        {
+          "name": "Scales to Scales Tarn",
+          "distance_km": 3.0,
+          "note": "Along the Glenderamackin, then up beside Scales Beck."
+        },
+        {
+          "name": "Sharp Edge",
+          "distance_km": 0.8,
+          "note": "A narrow arete. The sloping slab at the far end is slippery when wet."
+        },
+        {
+          "name": "Atkinson Pike to Hallsfell Top",
+          "distance_km": 0.6,
+          "note": "Across the saddle to the summit."
+        },
+        {
+          "name": "Down Scales Fell",
+          "distance_km": 3.0,
+          "note": "Broad grassy shoulder, easy going."
+        },
+        {
+          "name": "Back to Scales",
+          "distance_km": 1.6,
+          "note": "Along the old road above the A66."
+        }
+      ],
+      "excerpt": "The best-known scramble in the Lakes: a blade of rock above Scales Tarn, then a broad, easy way down.",
+      "content": "<p>Sharp Edge is short, about ten minutes of real scrambling, but it is exposed all the way and there is no easy way off once you are on it. The rock is slate and turns greasy with the first drops of rain. The slab near the end, which slopes to the north, is where most accidents happen.</p><p>If the edge looks wrong when you reach Scales Tarn, it is a fine walk to turn back there, or to climb Scales Fell instead and come down the same way.</p>",
+      "image": "content/images/catbells.jpg",
+      "alt": "Blencathra, far right, and Skiddaw across the valley from the Catbells ridge",
+      "winter_note": "In winter conditions Sharp Edge is a graded climb. Walkers without ice axe, crampons and experience turn back at Scales Tarn."
+    },
+    {
+      "slug": "helvellyn-by-striding-edge",
+      "title": "Helvellyn by Striding Edge",
+      "valley": "ullswater",
+      "difficulty": "scramble",
+      "distance_km": 13.5,
+      "ascent_m": 950,
+      "time_min_h": 6,
+      "time_max_h": 7.5,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "ridge",
+        "tarn",
+        "bus-back"
+      ],
+      "fells": [
+        "helvellyn",
+        "catstye-cam"
+      ],
+      "start": {
+        "place": "Glenridding village",
+        "grid_ref": "NY 386 169",
+        "postcode": "CA11 0PD",
+        "parking": true,
+        "parking_note": "Pay and display by the information centre, 200 spaces.",
+        "bus": "508 Penrith to Windermere, stops at the car park."
+      },
+      "stages": [
+        {
+          "name": "Glenridding to the Hole-in-the-Wall",
+          "distance_km": 4.0,
+          "note": "Up the Grisedale side, through the gap in the wall."
+        },
+        {
+          "name": "Striding Edge",
+          "distance_km": 1.2,
+          "note": "Keep to the crest or the path just below it on the north side. Climbing down the last tower is the crux."
+        },
+        {
+          "name": "Summit plateau",
+          "distance_km": 0.6,
+          "note": "The memorials, the trig point and the cross-shaped shelter."
+        },
+        {
+          "name": "Swirral Edge and Catstye Cam",
+          "distance_km": 1.5,
+          "note": "Shorter and steeper than Striding Edge, loose at the top."
+        },
+        {
+          "name": "Red Tarn Beck to Glenridding",
+          "distance_km": 6.2,
+          "note": "Past the old Greenside lead mine."
+        }
+      ],
+      "excerpt": "The classic: up one edge, down the other, with Red Tarn between them and most of the Lake District in view from the top.",
+      "content": "<p>Striding Edge is longer than Sharp Edge but less committing: a path runs just below the crest on the north side for most of its length. The awkward bit is at the end, a ten metre tower you climb down on good holds.</p><p>The summit plateau is wide and flat, and in cloud it has fooled walkers into the cornice above Red Tarn. Find the trig point, then the cairn at the top of Swirral Edge, before you start down.</p>",
+      "image": "content/images/helvellyn.jpg",
+      "alt": "Four walkers looking down to Ullswater from the Helvellyn range",
+      "winter_note": "The east face holds snow into May and builds a cornice above Red Tarn. Ice axe and crampons, and the skill to use them."
+    },
+    {
+      "slug": "aira-force-and-gowbarrow",
+      "title": "Aira Force and Gowbarrow Fell",
+      "valley": "ullswater",
+      "difficulty": "moderate",
+      "distance_km": 7.0,
+      "ascent_m": 420,
+      "time_min_h": 2.5,
+      "time_max_h": 3.5,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "waterfall",
+        "woodland",
+        "lakeshore",
+        "bus-back"
+      ],
+      "fells": [
+        "gowbarrow-fell"
+      ],
+      "start": {
+        "place": "Aira Force car park",
+        "grid_ref": "NY 401 200",
+        "postcode": "CA11 0JS",
+        "parking": true,
+        "parking_note": "National Trust, pay or show your card. Busy from 10am.",
+        "bus": "508 Penrith to Windermere. Ullswater Steamers call at Aira Green pier."
+      },
+      "stages": [
+        {
+          "name": "Car park to Aira Force",
+          "distance_km": 0.8,
+          "note": "Footbridges above and below the 20 metre fall."
+        },
+        {
+          "name": "High Force and back across the beck",
+          "distance_km": 0.7,
+          "note": "Smaller falls in old woodland."
+        },
+        {
+          "name": "Up Gowbarrow Fell",
+          "distance_km": 2.0,
+          "note": "Bracken, then heather, to the trig point."
+        },
+        {
+          "name": "The Gowbarrow terrace",
+          "distance_km": 2.5,
+          "note": "A shelf path high above the lake: the best view of Ullswater from this shore."
+        },
+        {
+          "name": "Down to the car park",
+          "distance_km": 1.0,
+          "note": "Past the ruined shooting lodge."
+        }
+      ],
+      "excerpt": "A waterfall in a gorge, a small heathery top and a terrace path above Ullswater. Short, varied, good in any season.",
+      "content": "<p>Most visitors see Aira Force from the lower bridge and go back to the tea room. Keep going: the path above the falls is quieter, and Gowbarrow is one of the best small fells in the Lakes.</p><p>The terrace path on the way down is narrow in places with a steep drop to the lake road. Children on a lead rein here.</p>",
+      "image": "content/images/helvellyn.jpg",
+      "alt": "Ullswater from the fells above it, under a heavy sky",
+      "winter_note": null
+    },
+    {
+      "slug": "scafell-pike-from-wasdale-head",
+      "title": "Scafell Pike from Wasdale Head",
+      "valley": "wasdale",
+      "difficulty": "hard",
+      "distance_km": 9.0,
+      "ascent_m": 950,
+      "time_min_h": 5,
+      "time_max_h": 6,
+      "route_type": "out-and-back",
+      "return_by": null,
+      "features": [],
+      "fells": [
+        "scafell-pike"
+      ],
+      "start": {
+        "place": "Lake Head, Wasdale",
+        "grid_ref": "NY 182 074",
+        "postcode": "",
+        "parking": true,
+        "parking_note": "National Trust, pay, 60 cars. No parking on the verges: the road is the mountain rescue route.",
+        "bus": ""
+      },
+      "stages": [
+        {
+          "name": "Car park to Lingmell Gill bridge",
+          "distance_km": 1.2,
+          "note": "Flat, then the bridge over the gill."
+        },
+        {
+          "name": "Brown Tongue",
+          "distance_km": 1.6,
+          "note": "A relentless stone staircase, the steepest part of the day."
+        },
+        {
+          "name": "Hollow Stones to Lingmell col",
+          "distance_km": 0.9,
+          "note": "Grass gives way to rock."
+        },
+        {
+          "name": "Lingmell col to the summit",
+          "distance_km": 0.8,
+          "note": "A boulder field. Follow the big cairns in mist."
+        },
+        {
+          "name": "Back the same way",
+          "distance_km": 4.5,
+          "note": "Take a bearing off the summit: the wrong path drops into Eskdale."
+        }
+      ],
+      "excerpt": "The shortest way up England's highest mountain, and still a full day: steep from the start, stony from half way.",
+      "content": "<p>Wasdale is the shortest approach to Scafell Pike and the steepest. Brown Tongue gets the climb out of the way early, then the ground turns to boulders that slow everyone down.</p><p>The summit is often in cloud and every direction looks the same. More walkers get lost coming down from here than on any other Lakeland top: they follow a path off the plateau and arrive in Eskdale, hours from their car.</p>",
+      "image": "content/images/wasdale.jpg",
+      "alt": "Great Gable and the Wasdale fells mirrored in Wast Water",
+      "winter_note": "Snow lies on the summit plateau from November. Navigation in white-out needs a map, a compass and practice."
+    },
+    {
+      "slug": "wasdale-head-and-st-olafs",
+      "title": "Wast Water and Wasdale Head",
+      "valley": "wasdale",
+      "difficulty": "easy",
+      "distance_km": 5.0,
+      "ascent_m": 60,
+      "time_min_h": 1.5,
+      "time_max_h": 2,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "lakeshore"
+      ],
+      "fells": [],
+      "start": {
+        "place": "Lake Head, Wasdale",
+        "grid_ref": "NY 182 074",
+        "postcode": "",
+        "parking": true,
+        "parking_note": "National Trust, pay, 60 cars.",
+        "bus": ""
+      },
+      "stages": [
+        {
+          "name": "Lake Head to Down in the Dale",
+          "distance_km": 1.8,
+          "note": "Flat fields between drystone walls."
+        },
+        {
+          "name": "St Olaf's church",
+          "distance_km": 0.5,
+          "note": "One of the smallest churches in England, with climbers' graves under the yews."
+        },
+        {
+          "name": "Wasdale Head Inn",
+          "distance_km": 0.4,
+          "note": "Where British rock climbing started."
+        },
+        {
+          "name": "Back along Mosedale Beck and the lake",
+          "distance_km": 2.3,
+          "note": "Herdwick sheep, and Great Gable straight ahead."
+        }
+      ],
+      "excerpt": "A flat loop at the head of the valley: the lake, a tiny church and the inn where climbing began, with the big fells all round.",
+      "content": "<p>The walk for the day the tops are in cloud, or for whoever in the group is not climbing Scafell Pike. The fields at Wasdale Head are some of the oldest enclosures in the Lakes, and the walls are worth looking at.</p>",
+      "image": "content/images/wasdale.jpg",
+      "alt": "Wast Water on a still autumn morning, the fells reflected in the water",
+      "winter_note": null
+    },
+    {
+      "slug": "old-man-of-coniston-by-low-water",
+      "title": "Old Man of Coniston by Low Water",
+      "valley": "coniston",
+      "difficulty": "hard",
+      "distance_km": 11.0,
+      "ascent_m": 800,
+      "time_min_h": 5,
+      "time_max_h": 6,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "tarn",
+        "waterfall",
+        "bus-back"
+      ],
+      "fells": [
+        "coniston-old-man"
+      ],
+      "start": {
+        "place": "Coniston village",
+        "grid_ref": "SD 303 975",
+        "postcode": "LA21 8EH",
+        "parking": true,
+        "parking_note": "Pay and display on Ruskin Avenue, 150 spaces.",
+        "bus": "505 from Windermere and Ambleside."
+      },
+      "stages": [
+        {
+          "name": "Village to Miners Bridge",
+          "distance_km": 1.5,
+          "note": "Up Church Beck past a string of waterfalls."
+        },
+        {
+          "name": "Coppermines Valley",
+          "distance_km": 1.2,
+          "note": "Old mine buildings and spoil heaps."
+        },
+        {
+          "name": "Quarry path to Low Water",
+          "distance_km": 1.8,
+          "note": "Steep, through slate quarry levels. Keep out of the old workings."
+        },
+        {
+          "name": "Low Water to the summit",
+          "distance_km": 0.9,
+          "note": "Zigzags to a big slate cairn."
+        },
+        {
+          "name": "Down the Walna Scar Road",
+          "distance_km": 4.0,
+          "note": "An old packhorse road, wide and easy."
+        },
+        {
+          "name": "Back into the village",
+          "distance_km": 1.6,
+          "note": "By the lane past the Sun Hotel."
+        }
+      ],
+      "excerpt": "Up through the copper mines and slate quarries to a tarn in a hollow, then the summit, and back by an old packhorse road.",
+      "content": "<p>The Old Man carries its industrial past openly: mine levels, rusting cable and slate tips all the way up. Stay on the path, several shafts are open and unfenced.</p><p>Low Water sits in a deep hollow just below the summit, and is often still and dark when the top is windy. The Walna Scar Road makes for an easy, quick descent.</p>",
+      "image": "content/images/coniston.jpg",
+      "alt": "Coniston village and Coniston Water seen from the slopes of the Old Man",
+      "winter_note": null
+    },
+    {
+      "slug": "tarn-hows-circuit",
+      "title": "Tarn Hows circuit",
+      "valley": "coniston",
+      "difficulty": "easy",
+      "distance_km": 3.0,
+      "ascent_m": 60,
+      "time_min_h": 1,
+      "time_max_h": 1.5,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "tarn",
+        "woodland"
+      ],
+      "fells": [],
+      "start": {
+        "place": "Tarn Hows car park",
+        "grid_ref": "SD 326 995",
+        "postcode": "LA21 8AQ",
+        "parking": true,
+        "parking_note": "National Trust, pay, 100 spaces. Toilets at the top car park.",
+        "bus": ""
+      },
+      "stages": [
+        {
+          "name": "Car park to the dam",
+          "distance_km": 0.4,
+          "note": "Downhill on a wide track."
+        },
+        {
+          "name": "West shore",
+          "distance_km": 1.2,
+          "note": "Level and firm, fine for all-terrain pushchairs."
+        },
+        {
+          "name": "North end and east shore",
+          "distance_km": 1.4,
+          "note": "Through larch and pine, then back up to the car park."
+        }
+      ],
+      "excerpt": "A level path round a wooded tarn, fine for pushchairs and anyone who wants the fells as a view rather than a climb.",
+      "content": "<p>Tarn Hows looks wild but was shaped in the nineteenth century: the tarn was dammed and the trees planted for the view. The path round it is the most accessible walk in the register, with benches every few hundred metres.</p>",
+      "image": "content/images/coniston.jpg",
+      "alt": "Green fields and Coniston Water under a broken sky",
+      "winter_note": null
+    },
+    {
+      "slug": "loughrigg-fell-and-terrace",
+      "title": "Loughrigg Fell and Terrace",
+      "valley": "grasmere",
+      "difficulty": "moderate",
+      "distance_km": 8.5,
+      "ascent_m": 350,
+      "time_min_h": 3,
+      "time_max_h": 4,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "tarn",
+        "lakeshore",
+        "bus-back"
+      ],
+      "fells": [
+        "loughrigg-fell"
+      ],
+      "start": {
+        "place": "White Moss car park",
+        "grid_ref": "NY 350 065",
+        "postcode": "LA22 9SE",
+        "parking": true,
+        "parking_note": "Lake District National Park, pay, 80 spaces either side of the A591.",
+        "bus": "555 Kendal to Keswick, White Moss stop."
+      },
+      "stages": [
+        {
+          "name": "White Moss to Loughrigg Terrace",
+          "distance_km": 1.5,
+          "note": "Over the river and up through the wood."
+        },
+        {
+          "name": "Up to the summit",
+          "distance_km": 1.0,
+          "note": "Stone steps, then a maze of knolls. The trig point is on the highest."
+        },
+        {
+          "name": "Summit to Loughrigg Tarn",
+          "distance_km": 2.0,
+          "note": "Down across open fell, lots of paths: keep the tarn in sight."
+        },
+        {
+          "name": "Loughrigg Tarn to Rydal Cave",
+          "distance_km": 2.4,
+          "note": "Along the lane, then the quarry track."
+        },
+        {
+          "name": "Rydal Cave to White Moss",
+          "distance_km": 1.6,
+          "note": "A quarry cave with stepping stones, then the river."
+        }
+      ],
+      "excerpt": "A low fell with a big view: up from the Terrace above Grasmere, round by Loughrigg Tarn, back through Rydal Cave.",
+      "content": "<p>Loughrigg is barely 335 metres high but its top is a confusing knot of hummocks and paths. In mist it is easy to come down in the wrong valley, so carry a map even here.</p><p>The Terrace is the view of Grasmere that ends up on postcards. Rydal Cave on the way back is a former slate quarry, safe to walk into on the stepping stones when the water is low.</p>",
+      "image": "content/images/grasmere.jpg",
+      "alt": "Grasmere and its island from the stone steps on Loughrigg Fell",
+      "winter_note": null
+    },
+    {
+      "slug": "rydal-water-and-the-coffin-route",
+      "title": "Rydal Water and the Coffin Route",
+      "valley": "grasmere",
+      "difficulty": "easy",
+      "distance_km": 6.5,
+      "ascent_m": 140,
+      "time_min_h": 2,
+      "time_max_h": 2.5,
+      "route_type": "linear",
+      "return_by": "555 bus from Grasmere back to Ambleside, every 30 minutes during the day.",
+      "features": [
+        "lakeshore",
+        "bus-back"
+      ],
+      "fells": [],
+      "start": {
+        "place": "Rydal Road car park, Ambleside",
+        "grid_ref": "NY 375 047",
+        "postcode": "LA22 9AN",
+        "parking": true,
+        "parking_note": "Pay and display, 90 spaces.",
+        "bus": "555 Kendal to Keswick, Ambleside stop."
+      },
+      "stages": [
+        {
+          "name": "Ambleside to Rydal through Rydal Park",
+          "distance_km": 2.2,
+          "note": "Parkland and a stone bridge over the Rothay."
+        },
+        {
+          "name": "Rydal Mount to White Moss on the Coffin Route",
+          "distance_km": 1.8,
+          "note": "The old path once used to carry coffins to Grasmere church. Look for the flat resting stones."
+        },
+        {
+          "name": "White Moss to Grasmere village",
+          "distance_km": 2.5,
+          "note": "Past Dove Cottage into the village."
+        }
+      ],
+      "excerpt": "From Ambleside to Grasmere on the path Wordsworth walked daily, with Rydal Water below and the bus to bring you back.",
+      "content": "<p>The Coffin Route is a terrace path along the foot of Nab Scar. Before Rydal had its own church, coffins were carried along it to Grasmere: the flat stones by the path are where the bearers rested.</p><p>It ends in Grasmere village, which has more tea rooms than seems possible, and the 555 every half hour back to Ambleside.</p>",
+      "image": "content/images/grasmere.jpg",
+      "alt": "Grasmere lake under heavy cloud, seen from the fellside",
+      "winter_note": null
+    },
+    {
+      "slug": "fairfield-horseshoe",
+      "title": "Fairfield Horseshoe",
+      "valley": "grasmere",
+      "difficulty": "hard",
+      "distance_km": 17.0,
+      "ascent_m": 1000,
+      "time_min_h": 6.5,
+      "time_max_h": 8,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "ridge",
+        "bus-back"
+      ],
+      "fells": [
+        "nab-scar",
+        "heron-pike",
+        "great-rigg",
+        "fairfield",
+        "hart-crag",
+        "dove-crag",
+        "high-pike",
+        "low-pike"
+      ],
+      "start": {
+        "place": "Rydal Road car park, Ambleside",
+        "grid_ref": "NY 375 047",
+        "postcode": "LA22 9AN",
+        "parking": true,
+        "parking_note": "Pay and display, 90 spaces.",
+        "bus": "555 Kendal to Keswick, Ambleside stop."
+      },
+      "stages": [
+        {
+          "name": "Ambleside to Nab Scar",
+          "distance_km": 3.5,
+          "note": "Through Rydal, then the steep shoulder above Rydal Mount."
+        },
+        {
+          "name": "Heron Pike and Great Rigg",
+          "distance_km": 3.0,
+          "note": "Grassy ridge, climbing steadily."
+        },
+        {
+          "name": "Fairfield",
+          "distance_km": 1.2,
+          "note": "A broad stony top with cairns everywhere. Take a bearing in cloud."
+        },
+        {
+          "name": "Hart Crag and Dove Crag",
+          "distance_km": 2.5,
+          "note": "Rockier going, with drops into Deepdale on the left."
+        },
+        {
+          "name": "High Pike and Low Pike",
+          "distance_km": 2.5,
+          "note": "Follow the wall all the way down."
+        },
+        {
+          "name": "Back to Ambleside",
+          "distance_km": 4.3,
+          "note": "Over Low Sweden Bridge and down Nook Lane."
+        }
+      ],
+      "excerpt": "Eight tops in a long horseshoe round Rydal Beck, starting and ending in Ambleside. A big day, without a single scramble.",
+      "content": "<p>The Horseshoe is long rather than difficult: the paths are clear and the ridge is wide most of the way. What catches people out is Fairfield itself, a flat, stony top where every cairn looks like the right one.</p><p>Walk it clockwise, as described, to get the steep climb done first and finish beside the wall that leads home.</p>",
+      "image": "content/images/grasmere.jpg",
+      "alt": "The fells above Grasmere, with the Fairfield ridge in cloud",
+      "winter_note": "Fairfield's summit is notorious in white-out: the cliffs of Cofa Pike and Deepdale lie a few metres from the cairns."
+    },
+    {
+      "slug": "stickle-tarn-and-pavey-ark",
+      "title": "Stickle Tarn and Pavey Ark",
+      "valley": "langdale",
+      "difficulty": "hard",
+      "distance_km": 6.0,
+      "ascent_m": 650,
+      "time_min_h": 3.5,
+      "time_max_h": 4.5,
+      "route_type": "circular",
+      "return_by": null,
+      "features": [
+        "tarn",
+        "waterfall",
+        "bus-back"
+      ],
+      "fells": [
+        "pavey-ark",
+        "harrison-stickle"
+      ],
+      "start": {
+        "place": "New Dungeon Ghyll",
+        "grid_ref": "NY 295 064",
+        "postcode": "LA22 9JX",
+        "parking": true,
+        "parking_note": "Stickle Ghyll National Trust car park, pay. Full by half past nine in summer.",
+        "bus": "516 Langdale Rambler from Ambleside."
+      },
+      "stages": [
+        {
+          "name": "Car park to Stickle Tarn",
+          "distance_km": 2.0,
+          "note": "Pitched path beside the gill, with short rock steps."
+        },
+        {
+          "name": "Stickle Tarn to Pavey Ark by North Rake",
+          "distance_km": 1.2,
+          "note": "The walkers' way up. Jack's Rake, the diagonal line across the crag, is a graded scramble: not this route."
+        },
+        {
+          "name": "Harrison Stickle",
+          "distance_km": 0.6,
+          "note": "The highest of the Langdale Pikes."
+        },
+        {
+          "name": "Down the Dungeon Ghyll path",
+          "distance_km": 2.2,
+          "note": "Steep and loose near the top."
+        }
+      ],
+      "excerpt": "A steep pull to a tarn under a great wall of rock, then round the back of Pavey Ark to the tops of the Langdale Pikes.",
+      "content": "<p>Stickle Tarn sits under the cliff of Pavey Ark, and the climb to it is as steep as anything in the register. North Rake goes round the back of the crag on grass and is far easier than it looks from the tarn.</p>",
+      "image": "content/images/langdale.jpg",
+      "alt": "The Langdale fells from a rocky top, under low cloud",
+      "winter_note": "North Rake fills with snow and the Dungeon Ghyll descent ices early. Crampons from the first hard frost."
+    },
+    {
+      "slug": "elterwater-and-skelwith-force",
+      "title": "Elterwater and Skelwith Force",
+      "valley": "langdale",
+      "difficulty": "easy",
+      "distance_km": 6.0,
+      "ascent_m": 50,
+      "time_min_h": 1.5,
+      "time_max_h": 2,
+      "route_type": "out-and-back",
+      "return_by": null,
+      "features": [
+        "waterfall",
+        "lakeshore",
+        "woodland",
+        "bus-back"
+      ],
+      "fells": [],
+      "start": {
+        "place": "Elterwater village",
+        "grid_ref": "NY 328 047",
+        "postcode": "LA22 9HP",
+        "parking": true,
+        "parking_note": "National Trust car park in the village, pay, 40 spaces.",
+        "bus": "516 Langdale Rambler from Ambleside."
+      },
+      "stages": [
+        {
+          "name": "Elterwater to the lake shore",
+          "distance_km": 1.0,
+          "note": "Through the meadows by the Brathay."
+        },
+        {
+          "name": "Riverside to Skelwith Force",
+          "distance_km": 1.7,
+          "note": "Woodland path, rough roots in places."
+        },
+        {
+          "name": "Skelwith Force and Skelwith Bridge",
+          "distance_km": 0.3,
+          "note": "A short, loud fall and a cafe in the old mill."
+        },
+        {
+          "name": "Back the same way",
+          "distance_km": 3.0,
+          "note": "The best views of the Pikes are on the return."
+        }
+      ],
+      "excerpt": "A riverside walk from Elterwater to a short, loud waterfall, with the Langdale Pikes behind you all the way back.",
+      "content": "<p>Elterwater is a reedy lake rather than a big one, and the path along it is easy and almost flat. Skelwith Force drops only five metres, but the whole of the Brathay goes through it.</p>",
+      "image": "content/images/langdale.jpg",
+      "alt": "Bracken-coloured fellsides in Great Langdale",
+      "winter_note": null
+    }
+  ],
+  "wardens": [
+    {
+      "username": "ruth-askew",
+      "name": "Ruth Askew"
+    },
+    {
+      "username": "tom-birkett",
+      "name": "Tom Birkett"
+    },
+    {
+      "username": "jess-hodgson",
+      "name": "Jess Hodgson"
+    }
+  ],
+  "reports": [
+    {
+      "trail": "helvellyn-by-striding-edge",
+      "checked_on": "2026-12-07",
+      "status": "caution",
+      "issue": "ice",
+      "diversion": "",
+      "note": "Striding Edge is iced on its north side from 900 metres. Crampons needed on the summit plateau. Swirral Edge is worse than Striding Edge.",
+      "warden": "ruth-askew"
+    },
+    {
+      "trail": "catbells-from-hawes-end",
+      "checked_on": "2026-12-08",
+      "status": "clear",
+      "issue": "",
+      "diversion": "",
+      "note": "Dry and busy. The launch runs the winter timetable, last boat back from Hawes End at 16:15.",
+      "warden": "tom-birkett"
+    },
+    {
+      "trail": "blencathra-by-sharp-edge",
+      "checked_on": "2026-12-06",
+      "status": "caution",
+      "issue": "ice",
+      "diversion": "",
+      "note": "Sharp Edge was glazed after Friday's frost. Use Scales Fell up and down until it thaws.",
+      "warden": "ruth-askew"
+    },
+    {
+      "trail": "stickle-tarn-and-pavey-ark",
+      "checked_on": "2026-12-04",
+      "status": "closed",
+      "issue": "works",
+      "diversion": "Use the Tarn Crag path on the west side of the gill, signed from the first footbridge.",
+      "note": "Path repairs on the lower Stickle Ghyll steps, Monday to Friday until 19 December.",
+      "warden": "jess-hodgson"
+    },
+    {
+      "trail": "aira-force-and-gowbarrow",
+      "checked_on": "2026-11-30",
+      "status": "caution",
+      "issue": "tree",
+      "diversion": "",
+      "note": "A beech is down across the upper path above High Force. Step over it on the left, the bank is firm.",
+      "warden": "tom-birkett"
+    },
+    {
+      "trail": "tarn-hows-circuit",
+      "checked_on": "2026-12-02",
+      "status": "clear",
+      "issue": "",
+      "diversion": "",
+      "note": "Whole circuit firm and dry. Fine for pushchairs.",
+      "warden": "jess-hodgson"
+    },
+    {
+      "trail": "loughrigg-fell-and-terrace",
+      "checked_on": "2026-11-28",
+      "status": "caution",
+      "issue": "flood",
+      "diversion": "",
+      "note": "The stepping stones at Rydal Cave are under water. Use the path above the cave.",
+      "warden": "jess-hodgson"
+    },
+    {
+      "trail": "scafell-pike-from-wasdale-head",
+      "checked_on": "2026-11-25",
+      "status": "clear",
+      "issue": "",
+      "diversion": "",
+      "note": "Brown Tongue dry. Summit clear of snow, but the boulder field is greasy in the mornings.",
+      "warden": "ruth-askew"
+    },
+    {
+      "trail": "old-man-of-coniston-by-low-water",
+      "checked_on": "2026-11-22",
+      "status": "caution",
+      "issue": "erosion",
+      "diversion": "",
+      "note": "Loose slate on the quarry zigzags below Low Water after the heavy rain. Go slowly on the way down.",
+      "warden": "tom-birkett"
+    },
+    {
+      "trail": "fairfield-horseshoe",
+      "checked_on": "2026-11-20",
+      "status": "clear",
+      "issue": "",
+      "diversion": "",
+      "note": "All eight tops clear. Wet underfoot between Hart Crag and Dove Crag.",
+      "warden": "ruth-askew"
+    }
+  ]
+}

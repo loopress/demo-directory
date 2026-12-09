@@ -1,0 +1,27 @@
+<!--
+title: About
+status: publish
+template: landing
+full-width: true
+-->
+<section class="c-page-head">
+  <h1>How the register works</h1>
+  <p class="c-lead">A guidebook goes out of date the day it is printed. The register is the opposite: fourteen walks, kept true by the people who walk them.</p>
+</section>
+<section class="c-prose c-about">
+  <h2>The wardens</h2>
+  <p>[register_info key="wardens"] volunteers, most of them from Keswick, Ambleside and Coniston, each adopt two or three routes. They walk each one at least once a season, and again after any big storm, and file a report from their phone before they are back at the car. A report says what they saw: the path is clear, take care somewhere specific, or the route is closed and which way to go instead.</p>
+  <h2>The numbers</h2>
+  <p>Distances are measured on Ordnance Survey 1:25,000 maps along the path actually walked, not the straight line, and rounded to the nearest hundred metres. Ascent is the total of every climb, not the height of the top. The time range runs from a fit walker who does not stop to a family who does: if you are slower than the slower figure, start earlier, not later.</p>
+  <h2>The grades</h2>
+  <p>Four grades, from easy to scramble, described on the <a href="/">home page</a>. They are for a dry summer day. In winter, every walk above 600 metres becomes a mountaineering day, and the trail pages say where ice and snow lie first.</p>
+  <h2 id="data">Using the data</h2>
+  <p>The whole register is open, as JSON, for walking apps, club newsletters or a screen in a youth hostel. No key, no account.</p>
+  <ul>
+    <li><code>/wp-json/loopress-api/v1/trails</code>: every walk, filtered with <code>valley</code>, <code>difficulty</code>, <code>feature</code>, <code>max_km</code> and <code>q</code>, sorted with <code>sort=distance|ascent|grade|name</code>.</li>
+    <li><code>/wp-json/loopress-api/v1/trails/&lt;slug&gt;</code>: one walk with its start, stages, summits and last reports.</li>
+    <li><code>/wp-json/loopress-api/v1/reports</code>: the latest condition reports.</li>
+  </ul>
+  <h2>Photos</h2>
+  <p>All photos come from Wikimedia Commons and are in the public domain or released under CC0. Their sources are listed in the site's repository.</p>
+</section>

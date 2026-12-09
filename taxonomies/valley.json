@@ -1,0 +1,12 @@
+{
+  "object_type": ["trail", "fell"],
+  "labels": {
+    "name": "Valleys",
+    "singular_name": "Valley",
+    "all_items": "All valleys"
+  },
+  "hierarchical": true,
+  "show_in_rest": true,
+  "show_admin_column": true,
+  "rewrite": { "slug": "valley" }
+}

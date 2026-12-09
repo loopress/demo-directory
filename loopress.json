@@ -1,0 +1,7 @@
+{
+  "$schema": "https://www.loopress.dev/schema/project-config.json",
+  "plugins": {
+    "secure-custom-fields": "6.9.11"
+  },
+  "activateChildTheme": true
+}

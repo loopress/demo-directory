@@ -1,0 +1,185 @@
+/* The register's tables: dense, ruled like a timetable, numbers right-aligned in tabular
+   figures. Below 760px each row becomes a small block: name, then the figures in one line. */
+.c-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.9375rem;
+}
+
+.c-table thead th {
+  padding: 8px 12px 8px 0;
+  border-bottom: 2px solid var(--c-ink);
+  color: var(--c-scree);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.c-table td,
+.c-table tbody th {
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px solid var(--c-rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+.c-table tbody th {
+  font-weight: 400;
+}
+
+.c-table tbody th a {
+  color: var(--c-ink);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.c-table tbody th a:hover {
+  color: var(--c-fell);
+  text-decoration: underline;
+}
+
+.c-table tbody tr:hover {
+  background: rgb(230 225 210 / 0.5);
+}
+
+.c-table .c-num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.c-sub {
+  display: block;
+  margin-top: 2px;
+  color: var(--c-scree);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.c-mono {
+  font-feature-settings: "tnum";
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Same columns in every valley's table, so the figures line up down the page. */
+.c-table thead th:nth-child(1) { width: 112px; }
+.c-table thead th:nth-child(3) { width: 132px; }
+.c-table thead th:nth-child(4) { width: 76px; }
+.c-table thead th:nth-child(5) { width: 84px; }
+.c-table thead th:nth-child(6) { width: 128px; padding-left: 16px; }
+.c-table td[data-label="Last report"] { padding-left: 16px; }
+.c-table--fells thead th { width: auto !important; }
+.c-table--fells thead th:nth-child(2) { width: 160px !important; }
+.c-table--fells td.c-num { padding-right: 24px; }
+.c-table--fells thead th:nth-child(3) { width: 170px !important; }
+.c-table--fells thead th:nth-child(4) { width: 120px !important; }
+.c-table--fells td[data-label="Climbed on"] { padding-left: 0; }
+
+/* Distance, with a bar to scale: 0.32rem per km. */
+.c-km {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.c-km::before {
+  content: "";
+  width: calc(var(--km) * 0.32rem);
+  height: 6px;
+  background: var(--c-tarn);
+}
+
+/* Fell heights, a bar to scale too: 0.05rem per 10 m. */
+.c-height {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.c-height::before {
+  content: "";
+  width: calc(var(--h) * 0.005rem);
+  height: 6px;
+  background: var(--c-fell);
+}
+
+@media (max-width: 760px) {
+  .c-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .c-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(3, auto) 1fr;
+    justify-content: start;
+    gap: 6px 18px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--c-rule);
+  }
+
+  .c-table td,
+  .c-table tbody th,
+  .c-table td[data-label="Last report"] {
+    padding: 0;
+    border: 0;
+  }
+
+  .c-table tbody th {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .c-table td[data-label="Grade"] {
+    grid-row: 1;
+    grid-column: 1 / span 2;
+  }
+
+  .c-table td[data-label="Last report"] {
+    white-space: nowrap;
+  }
+
+  .c-table td[data-label="Last report"] {
+    grid-row: 1;
+    grid-column: 3 / -1;
+    justify-self: end;
+  }
+
+  .c-table td[data-label="Last report"] .c-sub {
+    display: inline;
+    margin-left: 6px;
+  }
+
+  .c-table .c-num {
+    grid-row: 3;
+    text-align: left;
+  }
+
+  .c-table--fells tbody tr {
+    grid-template-columns: auto 1fr;
+  }
+
+  .c-table--fells tbody th {
+    grid-row: 1;
+  }
+
+  .c-table--fells td {
+    grid-row: auto !important;
+  }
+
+  .c-table--fells td[data-label="Area"] {
+    justify-self: end;
+  }
+
+  .c-table--fells td[data-label="Climbed on"] {
+    grid-column: 1 / -1;
+  }
+}
