@@ -1,0 +1,112 @@
+{
+  "key": "group_report_details",
+  "title": "Condition report",
+  "fields": [
+    {
+      "key": "field_report_trail",
+      "label": "Trail",
+      "name": "trail",
+      "type": "post_object",
+      "required": 1,
+      "post_type": [
+        "trail"
+      ],
+      "return_format": "id",
+      "ui": 1,
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_report_checked_on",
+      "label": "Walked on",
+      "name": "checked_on",
+      "type": "date_picker",
+      "required": 1,
+      "display_format": "j F Y",
+      "return_format": "Y-m-d",
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_report_status",
+      "label": "Status",
+      "name": "status",
+      "type": "select",
+      "required": 1,
+      "return_format": "value",
+      "choices": {
+        "clear": "Clear",
+        "caution": "Take care",
+        "closed": "Closed or diverted"
+      },
+      "default_value": "clear",
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_report_issue",
+      "label": "What changed",
+      "name": "issue",
+      "type": "select",
+      "required": 0,
+      "return_format": "label",
+      "choices": {
+        "erosion": "Path erosion",
+        "tree": "Fallen tree",
+        "ice": "Ice or snow",
+        "flood": "Flooded crossing",
+        "works": "Path works"
+      },
+      "conditional_logic": [
+        [
+          {
+            "field": "field_report_status",
+            "operator": "!=",
+            "value": "clear"
+          }
+        ]
+      ],
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_report_diversion",
+      "label": "Diversion",
+      "name": "diversion",
+      "type": "text",
+      "required": 0,
+      "instructions": "Which way to go instead.",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_report_status",
+            "operator": "==",
+            "value": "closed"
+          }
+        ]
+      ],
+      "allow_in_bindings": false
+    },
+    {
+      "key": "field_report_note",
+      "label": "Note for walkers",
+      "name": "note",
+      "type": "textarea",
+      "rows": 3,
+      "required": 1,
+      "allow_in_bindings": false
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "trail_report"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "acf_after_title",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "show_in_rest": 1
+}

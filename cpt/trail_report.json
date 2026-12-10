@@ -1,0 +1,17 @@
+{
+  "labels": {
+    "name": "Condition reports",
+    "singular_name": "Condition report",
+    "add_new_item": "File a condition report",
+    "edit_item": "Edit condition report",
+    "all_items": "All condition reports"
+  },
+  "public": false,
+  "show_ui": true,
+  "show_in_rest": true,
+  "menu_icon": "dashicons-flag",
+  "menu_position": 22,
+  "supports": ["title", "author"],
+  "capability_type": ["trail_report", "trail_reports"],
+  "map_meta_cap": true
+}

@@ -1,0 +1,225 @@
+:root {
+  --c-width: 1240px;
+  --c-gutter: clamp(16px, 4vw, 48px);
+  --c-ink: var(--wp--preset--color--contrast);
+  --c-paper: var(--wp--preset--color--base);
+  --c-fell: var(--wp--preset--color--accent-1);
+  --c-tarn: var(--wp--preset--color--accent-2);
+  --c-bracken: var(--wp--preset--color--accent-3);
+  --c-scree: var(--wp--preset--color--accent-4);
+  --c-lichen: var(--wp--preset--color--accent-5);
+  --c-rule: var(--wp--preset--color--accent-6);
+  --c-serif: var(--wp--preset--font-family--source-serif);
+  /* The 1 km squares of a walking map: the grid behind the home page's first band. */
+  --c-grid: repeating-linear-gradient(0deg, transparent 0 63px, var(--c-rule) 63px 64px),
+    repeating-linear-gradient(90deg, transparent 0 63px, var(--c-rule) 63px 64px);
+}
+
+body {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.c-main {
+  margin: 0;
+  padding-bottom: clamp(56px, 8vw, 112px);
+}
+
+.c-main > *,
+.c-header,
+.c-footer {
+  box-sizing: border-box;
+}
+
+/* The pages are pushed `full-width`, which lifts WordPress's content width off the post
+   content: each section sets its own, with `body` to outrank the layout rule. */
+body :is(.c-page-head, .c-results, .c-conditions, .c-about, .c-register, .c-grades, .c-plate, .c-sheet) {
+  box-sizing: border-box;
+  max-width: var(--c-width);
+  margin-inline: auto;
+  padding-inline: var(--c-gutter);
+}
+
+.c-about > * {
+  max-width: 68ch;
+}
+
+.c-page-head {
+  padding-top: clamp(32px, 5vw, 64px);
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.c-page-head h1 {
+  margin: 0 0 12px;
+}
+
+.c-lead {
+  max-width: 62ch;
+  margin: 0;
+  font-family: var(--c-serif);
+  font-size: var(--wp--preset--font-size--large);
+  line-height: 1.45;
+}
+
+.c-eyebrow,
+.c-eyebrow a {
+  margin: 0 0 10px;
+  color: var(--c-fell);
+  font-size: var(--wp--preset--font-size--small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.c-prose {
+  max-width: 68ch;
+  font-family: var(--c-serif);
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.c-prose h2 {
+  margin: 1.8em 0 0.4em;
+  font-size: var(--wp--preset--font-size--large);
+}
+
+.c-prose code {
+  font-size: 0.85em;
+  overflow-wrap: anywhere;
+}
+
+/* Header: the brand reads like the title of a map sheet. */
+.c-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  /* The rule under the header lines up with the content below it, not the window edge. */
+  width: min(calc(100% - 2 * var(--c-gutter)), calc(var(--c-width) - 2 * var(--c-gutter)));
+  margin: 0 auto;
+  padding: 18px 0;
+  border-bottom: 2px solid var(--c-ink);
+}
+
+.c-header > * {
+  margin-block: 0;
+}
+
+.c-brand {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 0 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.c-brand__mark {
+  grid-row: span 2;
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--c-ink);
+  /* A summit triangle over contour lines. */
+  background:
+    linear-gradient(135deg, transparent 49%, var(--c-ink) 49% 55%, transparent 55%) 0 0 / 50% 50% no-repeat,
+    linear-gradient(225deg, transparent 49%, var(--c-ink) 49% 55%, transparent 55%) 100% 0 / 50% 50% no-repeat,
+    repeating-linear-gradient(0deg, transparent 0 4px, var(--c-fell) 4px 5px) 0 100% / 100% 50% no-repeat;
+}
+
+.c-brand__name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.c-brand__season {
+  color: var(--c-scree);
+  font-size: 0.8125rem;
+  line-height: 1.2;
+}
+
+.c-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+
+.c-header__nav a {
+  padding: 6px 0;
+  color: var(--c-ink);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.c-header__nav a:hover,
+.c-header__nav a:focus-visible {
+  border-bottom-color: var(--c-fell);
+}
+
+/* Footer */
+.c-footer {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 24px 48px;
+  max-width: none;
+  margin: 0;
+  padding: 40px max(var(--c-gutter), calc((100% - var(--c-width)) / 2 + var(--c-gutter)));
+  background: var(--c-ink);
+  color: var(--c-paper);
+  font-size: var(--wp--preset--font-size--small);
+}
+
+.c-footer > * {
+  margin: 0;
+}
+
+.c-footer p {
+  margin: 0 0 6px;
+}
+
+.c-footer a {
+  color: var(--c-paper);
+  overflow-wrap: anywhere;
+}
+
+.c-footer__label {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.c-footer__emergency {
+  padding-left: 14px;
+  border-left: 4px solid var(--c-bracken);
+}
+
+.c-footer__small {
+  grid-column: 1 / -1;
+  padding-top: 18px;
+  border-top: 1px solid rgb(243 240 230 / 0.2);
+  opacity: 0.85;
+}
+
+@media (max-width: 860px) {
+  .c-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .c-header {
+    padding-block: 14px;
+  }
+
+  .c-header__nav {
+    gap: 2px 18px;
+    font-size: 0.9375rem;
+  }
+}

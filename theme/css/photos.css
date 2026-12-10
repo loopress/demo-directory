@@ -1,0 +1,12 @@
+/* The home page plate, a file in theme/img/: the push copies it into the child theme, so it
+   travels with the code to every environment. Trail photos are featured images, content seeded
+   per site (content/). */
+.c-photo {
+  background-color: var(--c-lichen);
+  background-position: center 60%;
+  background-size: cover;
+}
+
+.c-photo--grasmere {
+  background-image: url("../img/grasmere.jpg");
+}

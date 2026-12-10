@@ -1,0 +1,9 @@
+/* Fell Register. Palette, type and sizes come from Global Styles
+   (theme/twentytwentyfive-global-styles.json), used here through the CSS variables WordPress
+   generates for them. This file holds only what Global Styles cannot: layout and components. */
+@import "./fonts.css";
+@import "./layout.css";
+@import "./table.css";
+@import "./components.css";
+@import "./trail.css";
+@import "./photos.css";

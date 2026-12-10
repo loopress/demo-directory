@@ -1,0 +1,17 @@
+{
+  "labels": {
+    "name": "Trails",
+    "singular_name": "Trail",
+    "add_new_item": "Add new trail",
+    "edit_item": "Edit trail",
+    "all_items": "All trails",
+    "search_items": "Search trails"
+  },
+  "public": true,
+  "has_archive": false,
+  "show_in_rest": true,
+  "menu_icon": "dashicons-location-alt",
+  "menu_position": 20,
+  "supports": ["title", "editor", "excerpt", "thumbnail", "revisions"],
+  "rewrite": { "slug": "trails" }
+}

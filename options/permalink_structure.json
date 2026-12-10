@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "permalink_structure",
+  "readonly": false,
+  "value": "/%postname%/"
+}

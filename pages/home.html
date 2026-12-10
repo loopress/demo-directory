@@ -1,0 +1,60 @@
+<!--
+title: Home
+status: publish
+template: landing
+full-width: true
+-->
+<section class="c-sheet">
+  <div class="c-sheet__intro">
+    <p class="c-eyebrow">[register_info key="season"] &middot; 14 walks &middot; 6 valleys</p>
+    <h1>Lake District walks, re-walked every season</h1>
+    <p class="c-lead">Twelve volunteer wardens walk every route in the register at least once a season and report what has changed: a fallen tree, an iced edge, a path closed for repairs. Check here before you set off.</p>
+    <form class="c-quick" role="search" method="get" action="/find-a-walk/">
+      <label class="c-field c-field--wide"><span>Name or place</span><input type="search" name="q" placeholder="Helvellyn, Grasmere, tarn"></label>
+      <label class="c-field"><span>Grade</span>
+        <select name="difficulty">
+          <option value="">Any grade</option>
+          <option value="easy">Easy</option>
+          <option value="moderate">Moderate</option>
+          <option value="hard">Hard</option>
+          <option value="scramble">Scramble</option>
+        </select>
+      </label>
+      <button type="submit" class="c-button">Find walks</button>
+    </form>
+  </div>
+  <aside class="c-sheet__board" aria-labelledby="board-title">
+    <h2 id="board-title" class="c-board-title">From the wardens</h2>
+    [condition_board limit="4"]
+    <p class="c-more"><a href="/conditions/">Every report this season</a></p>
+  </aside>
+</section>
+
+<section class="c-register" aria-labelledby="register-title">
+  <header class="c-register__head">
+    <h2 id="register-title">The register</h2>
+    <p>Easiest first in each valley. Distance bars are to scale, the longest is the Fairfield Horseshoe at 17 km.</p>
+    <dl class="c-legend">
+      <div><dt><span class="c-status c-status--clear">Clear</span></dt><dd>walked, nothing to report</dd></div>
+      <div><dt><span class="c-status c-status--caution">Take care</span></dt><dd>passable, read the report</dd></div>
+      <div><dt><span class="c-status c-status--closed">Closed</span></dt><dd>follow the diversion</dd></div>
+    </dl>
+  </header>
+  [trail_index]
+</section>
+
+<figure class="c-plate">
+  <div class="c-plate__photo c-photo c-photo--grasmere" role="img" aria-label="Grasmere and its island under heavy cloud, from the stone steps on Loughrigg Fell"></div>
+  <figcaption><strong>Grasmere from Loughrigg Fell.</strong> The steps on <a href="/trails/loughrigg-fell-and-terrace/">Loughrigg Fell and Terrace</a>, 8.5 km, moderate.</figcaption>
+</figure>
+
+<section class="c-grades" aria-labelledby="grades-title">
+  <h2 id="grades-title">How we grade a walk</h2>
+  <dl class="c-grades__list">
+    <div><dt><span class="c-grade c-grade--easy"><span class="c-grade__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Easy</span></dt><dd>Good paths and little climbing. Fine in trainers from May to September.</dd></div>
+    <div><dt><span class="c-grade c-grade--moderate"><span class="c-grade__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Moderate</span></dt><dd>A real climb on clear paths. Boots, a map, a warm layer and water.</dd></div>
+    <div><dt><span class="c-grade c-grade--hard"><span class="c-grade__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Hard</span></dt><dd>A long day on steep, rough ground. You need to navigate in cloud.</dd></div>
+    <div><dt><span class="c-grade c-grade--scramble"><span class="c-grade__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Scramble</span></dt><dd>Hands on rock with a drop below. Not in wind, rain or snow unless you have done it before.</dd></div>
+  </dl>
+  <p class="c-grades__note">A grade describes the walk on a dry summer day. Winter changes everything above 600 metres: the trail pages say where.</p>
+</section>

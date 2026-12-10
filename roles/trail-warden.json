@@ -1,0 +1,20 @@
+{
+  "name": "Trail warden",
+  "capabilities": {
+    "read": true,
+    "upload_files": true,
+    "edit_trail_reports": true,
+    "edit_published_trail_reports": true,
+    "publish_trail_reports": true,
+    "delete_trail_reports": true,
+    "delete_published_trail_reports": true,
+    "edit_others_trail_reports": false,
+    "delete_others_trail_reports": false,
+    "read_private_trail_reports": false,
+    "edit_posts": false,
+    "edit_pages": false,
+    "manage_categories": false,
+    "edit_theme_options": false,
+    "manage_options": false
+  }
+}

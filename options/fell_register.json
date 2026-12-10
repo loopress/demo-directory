@@ -1,0 +1,11 @@
+{
+  "autoload": "on",
+  "name": "fell_register",
+  "readonly": false,
+  "value": {
+    "season": "Winter 2026-27",
+    "wardens": 12,
+    "noticeboard": "Moot Hall, Market Square, Keswick CA12 5JR",
+    "emergency": "In an emergency on the fells, call 999, ask for the Police, then Mountain Rescue."
+  }
+}

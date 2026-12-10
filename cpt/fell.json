@@ -1,0 +1,16 @@
+{
+  "labels": {
+    "name": "Fells",
+    "singular_name": "Fell",
+    "add_new_item": "Add new fell",
+    "edit_item": "Edit fell",
+    "all_items": "All fells"
+  },
+  "public": true,
+  "has_archive": false,
+  "show_in_rest": true,
+  "menu_icon": "dashicons-image-filter",
+  "menu_position": 21,
+  "supports": ["title", "excerpt"],
+  "rewrite": { "slug": "fells" }
+}

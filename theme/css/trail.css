@@ -1,0 +1,221 @@
+/* One trail: a facts column with the figures a walker checks in the car park, the prose and
+   the stages beside it. */
+.c-trail__head,
+.c-trail__grid {
+  box-sizing: border-box;
+  max-width: var(--c-width);
+  margin-inline: auto;
+  padding-inline: var(--c-gutter);
+}
+
+.c-trail__head {
+  padding-top: clamp(24px, 4vw, 48px);
+  padding-bottom: 24px;
+}
+
+.c-trail__head > * {
+  margin-block: 0;
+}
+
+.c-crumbs {
+  margin-bottom: 18px !important;
+  font-size: 0.875rem;
+}
+
+.c-crumbs a::before {
+  content: "\2190\00a0";
+}
+
+.c-trail__head .wp-block-post-title {
+  max-width: 20ch;
+  margin-bottom: 14px;
+}
+
+.c-trail__head .c-lead p {
+  margin: 0;
+}
+
+.c-trail__photo {
+  max-width: var(--c-width);
+  margin: 0 auto;
+  padding-inline: var(--c-gutter);
+  box-sizing: border-box;
+}
+
+.c-trail__photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 21 / 8;
+  object-fit: cover;
+}
+
+.c-trail__grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  gap: 32px clamp(32px, 5vw, 72px);
+  margin-top: 32px;
+}
+
+.c-trail__aside {
+  align-self: start;
+  position: sticky;
+  top: 16px;
+}
+
+.c-facts {
+  border-top: 6px solid var(--c-ink);
+  padding-top: 14px;
+}
+
+.c-facts__grade {
+  margin: 0 0 12px;
+}
+
+.c-facts__numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0 0 16px;
+  border-block: 1px solid var(--c-ink);
+}
+
+.c-facts__numbers div {
+  padding: 10px 0;
+}
+
+.c-facts__numbers div + div {
+  padding-left: 12px;
+  border-left: 1px solid var(--c-rule);
+}
+
+.c-facts__numbers dt {
+  color: var(--c-scree);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.c-facts__numbers dd {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.c-facts__numbers small {
+  margin-left: 2px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.c-facts__list {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 10px 12px;
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.c-facts__list dt {
+  color: var(--c-scree);
+  font-weight: 500;
+}
+
+.c-facts__list dd {
+  margin: 0;
+}
+
+.c-fells {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-fells .c-num {
+  color: var(--c-scree);
+}
+
+.c-winter {
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border-left: 4px solid var(--c-tarn);
+  background: var(--c-lichen);
+  font-size: 0.9375rem;
+}
+
+.c-winter strong {
+  display: block;
+  color: var(--c-tarn);
+}
+
+.c-trail__body > .c-prose {
+  margin-top: 0;
+}
+
+.c-trail__body > .c-prose p:first-child {
+  margin-top: 0;
+}
+
+.c-section-title {
+  margin: 48px 0 12px;
+  font-size: var(--wp--preset--font-size--large);
+}
+
+.c-stages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--c-ink);
+}
+
+.c-stage {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 2px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.c-stage__km {
+  grid-row: span 2;
+  color: var(--c-tarn);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.c-stage h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+}
+
+.c-stage p {
+  max-width: 60ch;
+  margin: 0;
+  font-family: var(--c-serif);
+  line-height: 1.45;
+}
+
+.c-board--trail {
+  border-top: 2px solid var(--c-ink);
+}
+
+@media (max-width: 860px) {
+  .c-trail__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .c-trail__aside {
+    position: static;
+  }
+
+  .c-trail__photo img {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (max-width: 560px) {
+  .c-facts__numbers dd {
+    font-size: 1.375rem;
+    white-space: nowrap;
+  }
+}

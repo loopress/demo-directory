@@ -1,0 +1,41 @@
+<!--
+title: Trail
+-->
+<!-- wp:template-part {"slug":"header","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","className":"c-main c-trail"} -->
+<main class="wp-block-group c-main c-trail">
+<!-- wp:group {"className":"c-trail__head"} -->
+<div class="wp-block-group c-trail__head">
+<!-- wp:html -->
+<p class="c-crumbs"><a href="/find-a-walk/">All walks</a></p>
+<!-- /wp:html -->
+<!-- wp:post-terms {"term":"valley","className":"c-eyebrow"} /-->
+<!-- wp:post-title {"level":1} /-->
+<!-- wp:post-excerpt {"className":"c-lead"} /-->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:post-featured-image {"className":"c-trail__photo"} /-->
+
+<!-- wp:group {"className":"c-trail__grid"} -->
+<div class="wp-block-group c-trail__grid">
+<!-- wp:html -->
+<aside class="c-trail__aside" aria-label="Trail facts">[trail_facts part="panel"]</aside>
+<!-- /wp:html -->
+
+<!-- wp:group {"className":"c-trail__body"} -->
+<div class="wp-block-group c-trail__body">
+<!-- wp:post-content {"className":"c-prose"} /-->
+<!-- wp:html -->
+[trail_facts part="stages"]
+[trail_facts part="reports"]
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->

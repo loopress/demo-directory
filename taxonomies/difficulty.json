@@ -1,0 +1,12 @@
+{
+  "object_type": ["trail"],
+  "labels": {
+    "name": "Difficulty",
+    "singular_name": "Difficulty grade",
+    "all_items": "All grades"
+  },
+  "hierarchical": true,
+  "show_in_rest": true,
+  "show_admin_column": true,
+  "rewrite": { "slug": "difficulty" }
+}
