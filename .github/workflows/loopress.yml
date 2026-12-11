@@ -15,6 +15,9 @@ jobs:
       - uses: loopress/setup-ci@main
       # Secure Custom Fields first: `lps push` checks for ACF before it installs plugins (README, Limits).
       - run: lps plugin push --yes
+      # The site is built on Twenty Twenty-Five, not the image's default theme: the child theme and
+      # the Global Styles file are for it.
+      - run: lps theme activate twentytwentyfive --yes
       - run: lps push --yes
       # Fails on a known vulnerability in a pinned plugin version.
       - run: lps plugin audit
